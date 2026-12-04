@@ -17,10 +17,10 @@
 
 ## Remaining before submitting
 
-- [ ] **Public repo** — create a public GitHub repository and push this
-      project (code, README, samples, DEMO-SCRIPT.md). No secrets in the
-      repo: the Telegram token and any API key stay out (keys are read
-      from environment variables only). → this URL is the **project link**.
+- [x] **Public repo** — DONE 4 Dec 2026: https://github.com/yogiekw/dyor
+      (19 files pushed, initial commit 7adf89c). No secrets in the repo:
+      the Telegram token and any API key stay out (keys are read from
+      environment variables only). → this URL is the **project link**.
 - [ ] **Demo video** — record the phone screen recording per
       `DEMO-SCRIPT.md` (60–90 s), add narration, upload it (e.g. YouTube
       unlisted or Loom) and link it from the repo README.
