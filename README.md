@@ -13,6 +13,23 @@ Built for the Superteam Earn "Long Tail — AI Agents with CoinGecko Data"
 hackathon track (build window 1–15 Dec 2026; this project was created from
 scratch on 3 Dec 2026).
 
+## Demo
+
+52-second screen recording of the live bot, posted on X:
+https://x.com/Yogiekw/status/2128810410149306481
+
+Try it yourself: [@dyorcheck_bot](https://t.me/dyorcheck_bot) on
+Telegram — paste any Solana mint address.
+
+| A Pump.fun token | USDC |
+|---|---|
+| ![EXTREME risk report](docs/demo-extreme.png) | ![USDC report](docs/demo-usdc.png) |
+
+Same engine, opposite verdicts: the Pump.fun token scores **EXTREME
+100/100** (1 holder, $3,909 total liquidity), while USDC scores
+**MODERATE 30/100** (9.6M holders, $301M total liquidity). Data by
+CoinGecko API.
+
 ## Quick start
 
 ```bash

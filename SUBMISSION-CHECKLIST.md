@@ -21,12 +21,14 @@
       (19 files pushed, initial commit 7adf89c). No secrets in the repo:
       the Telegram token and any API key stay out (keys are read from
       environment variables only). → this URL is the **project link**.
-- [ ] **Demo video** — record the phone screen recording per
-      `DEMO-SCRIPT.md` (60–90 s), add narration, upload it (e.g. YouTube
-      unlisted or Loom) and link it from the repo README.
-- [ ] **Announcement tweet** — post the submission tweet from the
-      project's X account: what DYOR does, the demo video, the bot handle
-      @dyorcheck_bot, "Data by CoinGecko API", and the repo link.
+- [x] **Demo video** — DONE 4 Dec 2026: phone screen recording (52 s,
+      within the listing's max-3-minutes rule) posted on X inside the
+      announcement tweet and linked from the repo README, with two
+      screenshots from it in `docs/`.
+- [x] **Announcement tweet** — DONE 4 Dec 2026:
+      https://x.com/Yogiekw/status/2128810410149306481 — what DYOR does,
+      the demo video, @dyorcheck_bot, "Data by CoinGecko API", the repo
+      link, tags @superteam and @coingecko_api.
       → this URL is the **tweet link**.
 - [ ] **Superteam submission** — open the listing and submit with:
       project link = public repo URL; tweet link = announcement tweet URL.
