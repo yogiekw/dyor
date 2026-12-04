@@ -30,10 +30,11 @@
       the demo video, @dyorcheck_bot, "Data by CoinGecko API", the repo
       link, tags @superteam and @coingecko_api.
       → this URL is the **tweet link**.
-- [ ] **Superteam submission** — open the listing and submit with:
-      project link = public repo URL; tweet link = announcement tweet URL.
-      Submit **before 15 Dec 2026, 23:59 UTC** — do not leave it to the
-      final hour.
+- [x] **Superteam submission** — DONE 4 Dec 2026: submitted with
+      project link = the public repo URL and tweet link = the
+      announcement tweet URL. Confirmation shown: "Submission
+      Received! … Your submission has been received and is awaiting
+      review." Winners are announced 22 Dec 2026.
 
 ## Resolved
 
