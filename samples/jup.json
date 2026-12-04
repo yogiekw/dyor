@@ -1,0 +1,480 @@
+{
+  "pack": {
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "network": "solana",
+    "fetched_at": "2026-12-04T10:24:54+00:00",
+    "errors": [],
+    "token": {
+      "name": "Jupiter",
+      "symbol": "JUP",
+      "decimals": 6,
+      "image_url": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
+      "coingecko_coin_id": "jupiter-exchange-solana",
+      "price_usd": 0.2278279151,
+      "fdv_usd": 1563237913.3113,
+      "market_cap_usd": 756244965.353682,
+      "total_supply": 6861485399935659.0,
+      "circulating_supply": null,
+      "volume_usd_h24": 7916640.7784875,
+      "volume_usd_h6": null,
+      "volume_usd_h1": null,
+      "price_change_h24": null,
+      "price_change_h6": null,
+      "price_change_h1": null,
+      "total_reserve_in_usd": 3244304.796688389,
+      "gt_score": 89.6103896103896
+    },
+    "info": {
+      "description": "\nJupiter is a cryptocurrency exchange platform on the Solana blockchain, offering features such as token swapping, limit orders, dollar-cost averaging, and a bridge for asset transfers to Solana. It provides users with tools to find the best trading prices and includes a beta version for perpetual futures trading. Jupiter finds the best price route for your swap by aggregating all the major liquidity sources on Solana.",
+      "websites": [],
+      "twitter_handle": "JupiterExchange",
+      "telegram_handle": "jup_marketing",
+      "discord_url": "https://discord.com/invite/jup",
+      "gt_score": 89.6103896103896,
+      "holder_count": 825192,
+      "dist_top_10": 64.6483,
+      "dist_top_25": null,
+      "dist_top_50": null,
+      "dist_top_100": null,
+      "mint_authority": false,
+      "freeze_authority": false,
+      "is_honeypot": null
+    },
+    "pools": [
+      {
+        "name": "JUP / SOL",
+        "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+        "dex": "meteora",
+        "created_at": "2024-03-19T03:11:43Z",
+        "reserve_in_usd": 1575825.6777,
+        "volume_usd_h24": 2588600.92699639,
+        "price_change_h24": 6.2,
+        "buys_h24": 1575,
+        "sells_h24": 1426,
+        "buyers_h24": 242,
+        "sellers_h24": 248
+      },
+      {
+        "name": "JUP / SOL",
+        "address": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+        "dex": "orca",
+        "created_at": "2026-05-01T00:00:03Z",
+        "reserve_in_usd": 463169.3978,
+        "volume_usd_h24": 2176310.78527696,
+        "price_change_h24": 6.62,
+        "buys_h24": 12170,
+        "sells_h24": 11697,
+        "buyers_h24": 1256,
+        "sellers_h24": 1385
+      },
+      {
+        "name": "JUP / USDC",
+        "address": "Et6HnPjetV8AzmxNAfzKJ6ax5VM82ZB7phY465Ns5iZW",
+        "dex": "zerofi",
+        "created_at": "2026-06-16T00:25:35Z",
+        "reserve_in_usd": 67607.8421,
+        "volume_usd_h24": 1493213.85391095,
+        "price_change_h24": 6.16,
+        "buys_h24": 7500,
+        "sells_h24": 4235,
+        "buyers_h24": 1161,
+        "sellers_h24": 763
+      },
+      {
+        "name": "JUP / USDC",
+        "address": "HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+        "dex": "meteora",
+        "created_at": "2024-05-27T22:12:00Z",
+        "reserve_in_usd": 196771.6034,
+        "volume_usd_h24": 521488.264793906,
+        "price_change_h24": 6.94,
+        "buys_h24": 989,
+        "sells_h24": 1053,
+        "buyers_h24": 251,
+        "sellers_h24": 265
+      },
+      {
+        "name": "JUP / USDC",
+        "address": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+        "dex": "orca",
+        "created_at": "2026-05-01T00:00:03Z",
+        "reserve_in_usd": 50862.3489,
+        "volume_usd_h24": 376997.728269716,
+        "price_change_h24": 7.35,
+        "buys_h24": 13383,
+        "sells_h24": 15854,
+        "buyers_h24": 1974,
+        "sellers_h24": 2213
+      },
+      {
+        "name": "JUP / JitoSOL",
+        "address": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+        "dex": "meteora",
+        "created_at": "2024-03-19T03:11:43Z",
+        "reserve_in_usd": 336280.0192,
+        "volume_usd_h24": 143902.847678573,
+        "price_change_h24": 8.61,
+        "buys_h24": 535,
+        "sells_h24": 547,
+        "buyers_h24": 81,
+        "sellers_h24": 82
+      },
+      {
+        "name": "JUP / SOL",
+        "address": "Eio6hAieGTAmKgfvbEfbnXke6o5kfEd74tqHm2Z9SFjf",
+        "dex": "meteora",
+        "created_at": "2026-05-01T00:00:03Z",
+        "reserve_in_usd": 17812.076,
+        "volume_usd_h24": 137021.274976929,
+        "price_change_h24": 6.85,
+        "buys_h24": 3538,
+        "sells_h24": 3514,
+        "buyers_h24": 591,
+        "sellers_h24": 602
+      },
+      {
+        "name": "JUP / SOL",
+        "address": "HdsFGjjY46twFKjqHqUyT2bnRS4XCo1HaExts5CSNprU",
+        "dex": "meteora",
+        "created_at": "2024-04-24T11:12:00Z",
+        "reserve_in_usd": 185848.1937,
+        "volume_usd_h24": 127145.573117989,
+        "price_change_h24": 5.87,
+        "buys_h24": 530,
+        "sells_h24": 463,
+        "buyers_h24": 152,
+        "sellers_h24": 126
+      },
+      {
+        "name": "JUP / SOL 0.05%",
+        "address": "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+        "dex": "raydium-clmm",
+        "created_at": "2024-02-08T02:04:35Z",
+        "reserve_in_usd": 39172.7314,
+        "volume_usd_h24": 87551.8084964878,
+        "price_change_h24": 6.89,
+        "buys_h24": 4170,
+        "sells_h24": 4631,
+        "buyers_h24": 840,
+        "sellers_h24": 907
+      },
+      {
+        "name": "JUP / bSOL",
+        "address": "6cDtJkcJKFEsGDhptmgvy3XtbwyRqnW3GoGcmnwVzJ7U",
+        "dex": "meteora",
+        "created_at": "2024-03-19T03:11:43Z",
+        "reserve_in_usd": 177543.4984,
+        "volume_usd_h24": 52099.5146630984,
+        "price_change_h24": 7.32,
+        "buys_h24": 332,
+        "sells_h24": 247,
+        "buyers_h24": 50,
+        "sellers_h24": 46
+      },
+      {
+        "name": "JUP / SOL",
+        "address": "7qt1qBnQ5CNNpMH1no6jYAzuyazP5QWXsUZB7dot5kga",
+        "dex": "meteora",
+        "created_at": "2026-05-01T00:01:12Z",
+        "reserve_in_usd": 10841.5497,
+        "volume_usd_h24": 33362.9201304703,
+        "price_change_h24": 6.67,
+        "buys_h24": 2565,
+        "sells_h24": 2656,
+        "buyers_h24": 584,
+        "sellers_h24": 665
+      },
+      {
+        "name": "JUP / USDC",
+        "address": "BhQEFZCRnWKQ21LEt4DUby7fKynfmLVJcNjfHNqjEF61",
+        "dex": "meteora",
+        "created_at": "2024-05-21T15:22:00Z",
+        "reserve_in_usd": 15749.2079,
+        "volume_usd_h24": 32777.6350698958,
+        "price_change_h24": 7.37,
+        "buys_h24": 1538,
+        "sells_h24": 1512,
+        "buyers_h24": 394,
+        "sellers_h24": 382
+      },
+      {
+        "name": "MET / JUP",
+        "address": "EoFtFBgdBXzKeqZc5dtYGvnKicWEvfEZGTZQM9eFTJ6b",
+        "dex": "meteora",
+        "created_at": "2025-10-28T04:02:00Z",
+        "reserve_in_usd": 26008.7036,
+        "volume_usd_h24": 31539.5530594107,
+        "price_change_h24": 7.27,
+        "buys_h24": 1110,
+        "sells_h24": 1040,
+        "buyers_h24": 149,
+        "sellers_h24": 158
+      },
+      {
+        "name": "USDC / JUP",
+        "address": "6sT1fW2omQZxvUVnfrqSULdrauZ7tGDgdBcZcZF3Fu73",
+        "dex": "meteora",
+        "created_at": "2024-07-06T18:03:51Z",
+        "reserve_in_usd": 8478.7194,
+        "volume_usd_h24": 22672.2587816988,
+        "price_change_h24": 6.66,
+        "buys_h24": 202,
+        "sells_h24": 205,
+        "buyers_h24": 72,
+        "sellers_h24": 86
+      },
+      {
+        "name": "MET / JUP",
+        "address": "3xNGdc58axYtrJ64STQz5TrdQWVtWHLR888iRBbWZnEe",
+        "dex": "meteora",
+        "created_at": "2025-10-25T12:43:00Z",
+        "reserve_in_usd": 106364.0951,
+        "volume_usd_h24": 20026.2119718434,
+        "price_change_h24": 6.24,
+        "buys_h24": 80,
+        "sells_h24": 33,
+        "buyers_h24": 29,
+        "sellers_h24": 15
+      },
+      {
+        "name": "JUP / RAY 0.25%",
+        "address": "9ZpFyuMaHjSbM8feuarrWf4VZN2gmLxtwEc3e471n1KN",
+        "dex": "raydium-clmm",
+        "created_at": "2024-02-23T20:00:01Z",
+        "reserve_in_usd": 14941.3194,
+        "volume_usd_h24": 14531.8447916025,
+        "price_change_h24": 7.72,
+        "buys_h24": 984,
+        "sells_h24": 893,
+        "buyers_h24": 174,
+        "sellers_h24": 176
+      },
+      {
+        "name": "JUPCAT / JUP",
+        "address": "BdFK8v9bVSe9pSXSdGZfL4pzjRpeSyfrkePGiM1cZEdt",
+        "dex": "raydium",
+        "created_at": "2026-09-06T10:16:53Z",
+        "reserve_in_usd": 31317.2361,
+        "volume_usd_h24": 6442.7024838007,
+        "price_change_h24": 8.08,
+        "buys_h24": 32,
+        "sells_h24": 67,
+        "buyers_h24": 24,
+        "sellers_h24": 27
+      },
+      {
+        "name": "JUP / USDC",
+        "address": "AUgbdzNob9S8MiVHm4Qruqz3VsZGoqtMZnSzv45juDbL",
+        "dex": "meteora",
+        "created_at": "2024-03-19T03:11:43Z",
+        "reserve_in_usd": 86304.8485,
+        "volume_usd_h24": 6090.8832446976,
+        "price_change_h24": 6.21,
+        "buys_h24": 57,
+        "sells_h24": 57,
+        "buyers_h24": 45,
+        "sellers_h24": 30
+      },
+      {
+        "name": "MM / JUP",
+        "address": "HytGMpgATNyqF2pH1rvZ3JsK3EFneSSb66cTPRLs1va5",
+        "dex": "meteora",
+        "created_at": "2026-06-06T23:48:18Z",
+        "reserve_in_usd": 1577.5244,
+        "volume_usd_h24": 3841.2932103348,
+        "price_change_h24": 6.34,
+        "buys_h24": 380,
+        "sells_h24": 321,
+        "buyers_h24": 33,
+        "sellers_h24": 20
+      },
+      {
+        "name": "JUP / USDC",
+        "address": "EAFXa2hgKu4J7pqYLB2oUozgyd8qKHzWPMFoEE9zEi3R",
+        "dex": "meteora",
+        "created_at": "2026-11-10T18:59:48Z",
+        "reserve_in_usd": 415.6173,
+        "volume_usd_h24": 3243.4550634994,
+        "price_change_h24": 6.28,
+        "buys_h24": 101,
+        "sells_h24": 109,
+        "buyers_h24": 59,
+        "sellers_h24": 56
+      }
+    ],
+    "pool_count": 20,
+    "earliest_pool_created_at": "2024-02-08T02:04:35Z",
+    "top_pool": {
+      "name": "JUP / SOL",
+      "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+      "dex": "meteora",
+      "created_at": "2024-03-19T03:11:43Z",
+      "reserve_in_usd": 1575825.6777,
+      "volume_usd_h24": 2588600.92699639,
+      "price_change_h24": 6.2,
+      "buys_h24": 1575,
+      "sells_h24": 1426,
+      "buyers_h24": 242,
+      "sellers_h24": 248
+    },
+    "pool_aggregated_fields": [],
+    "top_holders": [
+      {
+        "address": "EXJHiMkj6NRFDfhWBMKccHNwdSpCT7tdvQeRf87yHm6T",
+        "amount": 1700000000.10888,
+        "percentage": 24.776,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "61aq585V8cR2sZBeawJFt2NPqmN7zDi1sws4KLs5xHXV",
+        "amount": 1682700001.58308,
+        "percentage": 24.5238,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "6tZT9AUcQn4iHMH79YZEXSy55kDLQ4VbA3PMtfLVNsFX",
+        "amount": 197596534.109502,
+        "percentage": 2.8798,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "FVhQ3QHvXudWSdGix2sdcG47YmrmUxRhf3KCBmiKfekf",
+        "amount": 173404950.752821,
+        "percentage": 2.5272,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "6DByueU46di4eSLW19Q5dg3oCBGL4knENTtHqVxrWA3P",
+        "amount": 159890361.0,
+        "percentage": 2.3303,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "Any5gL74oUQy9Psb3goym9STaYMau4CMrTkryS37T7iz",
+        "amount": 130282971.024728,
+        "percentage": 1.8988,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "CbU4oSFCk8SVgW23NLvb5BwctvWcZZHfxRD6HudP8gAo",
+        "amount": 126376933.041118,
+        "percentage": 1.8418,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "CPZmKkAhD2wv1Z21EUZvdH8ZeSD13geAnSfyVBwcW8XK",
+        "amount": 103869516.852063,
+        "percentage": 1.5138,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "6wsjaQTidXNqmPDw4st2yMtFmTk7yyBEox5SydFQeJe7",
+        "amount": 94414767.978779,
+        "percentage": 1.376,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+        "amount": 67300002.0,
+        "percentage": 0.9808,
+        "is_contract": null,
+        "label": null
+      }
+    ],
+    "coin": {
+      "id": "jupiter-exchange-solana",
+      "market_cap_rank": 76,
+      "categories": [
+        "Decentralized Exchange (DEX)",
+        "Exchange-based Tokens",
+        "Decentralized Finance (DeFi)",
+        "Perpetuals",
+        "Solana Ecosystem",
+        "Launchpad",
+        "GMCI DeFi Index",
+        "Dex Aggregator",
+        "GMCI Index",
+        "Made in USA",
+        "Unichain Ecosystem"
+      ],
+      "genesis_date": null,
+      "ath_usd": 2.0,
+      "ath_change_percentage": -88.54491,
+      "atl_usd": 0.135801
+    }
+  },
+  "score": {
+    "risk_score": 70,
+    "grade": "EXTREME",
+    "flags": [
+      {
+        "code": "holder_concentration",
+        "severity": "critical",
+        "title": "Extreme holder concentration",
+        "detail": "Top 10 holders control 64.6% of supply. For established tokens this figure typically includes exchange, treasury and vesting wallets, which this API tier does not label.",
+        "points": 30
+      },
+      {
+        "code": "whale_holder",
+        "severity": "high",
+        "title": "Single dominant holder",
+        "detail": "The largest single wallet holds 24.8% of supply.",
+        "points": 20
+      },
+      {
+        "code": "low_liquidity_ratio",
+        "severity": "high",
+        "title": "Liquidity is tiny next to valuation",
+        "detail": "Liquidity equals 0.21% of FDV.",
+        "points": 20
+      }
+    ],
+    "positives": [
+      {
+        "code": "many_holders",
+        "title": "Broad holder base",
+        "detail": "825,192 holder wallets reported."
+      },
+      {
+        "code": "deep_liquidity",
+        "title": "Deep liquidity",
+        "detail": "Total DEX liquidity is $3,244,305."
+      },
+      {
+        "code": "established",
+        "title": "Established market",
+        "detail": "Earliest tracked pool is 2.8 years old."
+      },
+      {
+        "code": "authorities_revoked",
+        "title": "Authorities revoked",
+        "detail": "Mint and freeze authorities are reported as revoked/none."
+      },
+      {
+        "code": "high_gt_score",
+        "title": "Strong GeckoTerminal score",
+        "detail": "GT score is 90/100."
+      },
+      {
+        "code": "cg_listed",
+        "title": "Listed on CoinGecko",
+        "detail": "CoinGecko coin id: jupiter-exchange-solana."
+      }
+    ],
+    "derived": {
+      "liquidity_fdv_pct": 0.20753749439304472,
+      "volume_fdv_ratio": 0.005064258428659922,
+      "age_days": 1030.3475042403936,
+      "top_pool_liquidity_share_pct": 48.57206016242733
+    }
+  }
+}

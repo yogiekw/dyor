@@ -1,0 +1,521 @@
+{
+  "pack": {
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "network": "solana",
+    "fetched_at": "2026-12-04T10:24:49+00:00",
+    "errors": [],
+    "token": {
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "decimals": 6,
+      "image_url": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+      "coingecko_coin_id": "usd-coin",
+      "price_usd": 1.0004068751,
+      "fdv_usd": 7648133209.65779,
+      "market_cap_usd": 68279517904.0507,
+      "total_supply": 7645022640588780.0,
+      "circulating_supply": null,
+      "volume_usd_h24": 1063853128.40923,
+      "volume_usd_h6": null,
+      "volume_usd_h1": null,
+      "price_change_h24": null,
+      "price_change_h6": null,
+      "price_change_h1": null,
+      "total_reserve_in_usd": 303509251.3757574,
+      "gt_score": 79.22077922077922
+    },
+    "info": {
+      "description": "USDC is a fully collateralized US dollar stablecoin. USDC is the bridge between dollars and trading on cryptocurrency exchanges. The technology behind CENTRE makes it possible to exchange value between people, businesses and financial institutions just like email between mail services and texts between SMS providers. We believe by removing artificial economic borders, we can create a more inclusive global economy.",
+      "websites": [
+        "https://www.circle.com/en/usdc"
+      ],
+      "twitter_handle": null,
+      "telegram_handle": null,
+      "discord_url": "https://discord.com/invite/buildoncircle",
+      "gt_score": 79.22077922077922,
+      "holder_count": 9643372,
+      "dist_top_10": 35.2412,
+      "dist_top_25": null,
+      "dist_top_50": null,
+      "dist_top_100": null,
+      "mint_authority": true,
+      "freeze_authority": true,
+      "is_honeypot": null
+    },
+    "pools": [
+      {
+        "name": "SOL / USDC",
+        "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+        "dex": "orca",
+        "created_at": "2026-05-01T00:00:06Z",
+        "reserve_in_usd": 17562394.8484,
+        "volume_usd_h24": 218582935.726657,
+        "price_change_h24": 0.28,
+        "buys_h24": 99560,
+        "sells_h24": 75582,
+        "buyers_h24": 8963,
+        "sellers_h24": 6256
+      },
+      {
+        "name": "USDG / USDC",
+        "address": "EXMcKF76kmBUH8xZ5fi1jv3ezh3eVQCeL4rQbpjCRxvF",
+        "dex": "manifest",
+        "created_at": "2026-04-17T18:01:59Z",
+        "reserve_in_usd": null,
+        "volume_usd_h24": 41919443.2261582,
+        "price_change_h24": -0.35,
+        "buys_h24": 15509,
+        "sells_h24": 20148,
+        "buyers_h24": 6,
+        "sellers_h24": 13
+      },
+      {
+        "name": "SOL / USDC",
+        "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+        "dex": "raydium-clmm",
+        "created_at": "2026-05-01T00:00:00Z",
+        "reserve_in_usd": 5390649.9453,
+        "volume_usd_h24": 40286079.6243965,
+        "price_change_h24": -0.05,
+        "buys_h24": 59763,
+        "sells_h24": 55520,
+        "buyers_h24": 5284,
+        "sellers_h24": 4057
+      },
+      {
+        "name": "cbBTC / USDC",
+        "address": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
+        "dex": "orca",
+        "created_at": "2026-05-01T00:00:05Z",
+        "reserve_in_usd": 3162438.8747,
+        "volume_usd_h24": 39181640.7914075,
+        "price_change_h24": 0.0,
+        "buys_h24": 54072,
+        "sells_h24": 51093,
+        "buyers_h24": 923,
+        "sellers_h24": 1049
+      },
+      {
+        "name": "SOL / USDC",
+        "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
+        "dex": "meteora",
+        "created_at": "2026-05-01T00:00:06Z",
+        "reserve_in_usd": 2341324.6731,
+        "volume_usd_h24": 33373308.4279313,
+        "price_change_h24": 0.09,
+        "buys_h24": 17318,
+        "sells_h24": 15948,
+        "buyers_h24": 1176,
+        "sellers_h24": 980
+      },
+      {
+        "name": "ZEC / USDC",
+        "address": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
+        "dex": "orca",
+        "created_at": "2026-05-01T00:05:06Z",
+        "reserve_in_usd": 3195892.6886,
+        "volume_usd_h24": 31051247.6816448,
+        "price_change_h24": 0.04,
+        "buys_h24": 36576,
+        "sells_h24": 37961,
+        "buyers_h24": 1665,
+        "sellers_h24": 1591
+      },
+      {
+        "name": "ANT / USDC",
+        "address": "FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt",
+        "dex": "meteora",
+        "created_at": "2026-11-19T19:25:09Z",
+        "reserve_in_usd": 581757.6789,
+        "volume_usd_h24": 31039072.7309899,
+        "price_change_h24": -0.02,
+        "buys_h24": 43101,
+        "sells_h24": 42006,
+        "buyers_h24": 2738,
+        "sellers_h24": 2633
+      },
+      {
+        "name": "SOL / USDC",
+        "address": "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu",
+        "dex": "humidifi",
+        "created_at": "2026-05-01T00:00:00Z",
+        "reserve_in_usd": 102477.3466,
+        "volume_usd_h24": 26833948.8818424,
+        "price_change_h24": 0.04,
+        "buys_h24": 22890,
+        "sells_h24": 19158,
+        "buyers_h24": 3384,
+        "sellers_h24": 3078
+      },
+      {
+        "name": "SOL / USDC",
+        "address": "DJNtGuBGEQiUCWE8F981M2C3ZghZt2XLD8f2sQdZ6rsZ",
+        "dex": "pancakeswap-v3-solana",
+        "created_at": "2026-05-01T00:00:00Z",
+        "reserve_in_usd": 1366249.4929,
+        "volume_usd_h24": 26276915.8446973,
+        "price_change_h24": 0.04,
+        "buys_h24": 182752,
+        "sells_h24": 178040,
+        "buyers_h24": 16908,
+        "sellers_h24": 18449
+      },
+      {
+        "name": "PYUSD / USDC",
+        "address": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+        "dex": "orca",
+        "created_at": "2024-05-29T03:06:00Z",
+        "reserve_in_usd": 17932906.3052,
+        "volume_usd_h24": 18418545.7940811,
+        "price_change_h24": 0.18,
+        "buys_h24": 1992,
+        "sells_h24": 846,
+        "buyers_h24": 705,
+        "sellers_h24": 266
+      },
+      {
+        "name": "cbBTC / USDC",
+        "address": "7ubS3GccjhQY99AYNKXjNJqnXjaokEdfdV915xnCb96r",
+        "dex": "meteora",
+        "created_at": "2024-11-07T22:38:00Z",
+        "reserve_in_usd": 1069901.0404,
+        "volume_usd_h24": 17054187.3277203,
+        "price_change_h24": 0.0,
+        "buys_h24": 12558,
+        "sells_h24": 12102,
+        "buyers_h24": 279,
+        "sellers_h24": 286
+      },
+      {
+        "name": "SOL / USDC",
+        "address": "BGm1tav58oGcsQJehL9WXBFXF7D27vZsKefj4xJKD5Y",
+        "dex": "meteora",
+        "created_at": "2026-05-01T00:00:06Z",
+        "reserve_in_usd": 2517121.0191,
+        "volume_usd_h24": 15295587.2880095,
+        "price_change_h24": 0.18,
+        "buys_h24": 4581,
+        "sells_h24": 4228,
+        "buyers_h24": 506,
+        "sellers_h24": 423
+      },
+      {
+        "name": "ZEC / USDC",
+        "address": "8WFduUYU7iX94E3ZMejpTXi5TadKh9j5qp5ez5uSBJwa",
+        "dex": "humidifi",
+        "created_at": "2026-05-01T00:03:05Z",
+        "reserve_in_usd": 50879.3133,
+        "volume_usd_h24": 13866781.3925809,
+        "price_change_h24": -0.02,
+        "buys_h24": 22337,
+        "sells_h24": 19388,
+        "buyers_h24": 1184,
+        "sellers_h24": 1252
+      },
+      {
+        "name": "ANT / USDC",
+        "address": "4v6geaGFiFfQP9HbrxSLdwFKsda8V7jr99ADYq9NtJV1",
+        "dex": "raydium-clmm",
+        "created_at": "2026-11-19T17:21:55Z",
+        "reserve_in_usd": 3148766.4701,
+        "volume_usd_h24": 12115345.9006262,
+        "price_change_h24": -0.01,
+        "buys_h24": 9205,
+        "sells_h24": 9688,
+        "buyers_h24": 2270,
+        "sellers_h24": 1964
+      },
+      {
+        "name": "SOL / USDC",
+        "address": "BwNJma5cJzn9jobrsc4d7UuWHekjai1B7oUdRzRnVqAM",
+        "dex": "zerofi",
+        "created_at": "2026-05-22T14:21:27Z",
+        "reserve_in_usd": 462180.5756,
+        "volume_usd_h24": 11631327.2595854,
+        "price_change_h24": -0.28,
+        "buys_h24": 11551,
+        "sells_h24": 15018,
+        "buyers_h24": 6062,
+        "sellers_h24": 7587
+      },
+      {
+        "name": "USDT / USDC",
+        "address": "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
+        "dex": "byreal",
+        "created_at": "2026-05-01T00:02:19Z",
+        "reserve_in_usd": 1077826.835,
+        "volume_usd_h24": 11511098.3816746,
+        "price_change_h24": 0.2,
+        "buys_h24": 47499,
+        "sells_h24": 45883,
+        "buyers_h24": 6392,
+        "sellers_h24": 6893
+      },
+      {
+        "name": "PYUSD / USDC",
+        "address": "GVJfHJsvrsWZmVj2JVQ3KyY1n7azyi8Z2FdBPxucUe58",
+        "dex": "manifest",
+        "created_at": "2026-04-17T18:01:44Z",
+        "reserve_in_usd": null,
+        "volume_usd_h24": 11112846.1960076,
+        "price_change_h24": -0.13,
+        "buys_h24": 4882,
+        "sells_h24": 4131,
+        "buyers_h24": 4,
+        "sellers_h24": 4
+      },
+      {
+        "name": "cbBTC / USDC",
+        "address": "J2gBtnqvzBkWEeNHKrph5WRckxD1waWhVEjRUrUhGhjc",
+        "dex": "zerofi",
+        "created_at": "2026-06-16T00:17:24Z",
+        "reserve_in_usd": 217923.5549,
+        "volume_usd_h24": 11098360.2219975,
+        "price_change_h24": -0.27,
+        "buys_h24": 4930,
+        "sells_h24": 3965,
+        "buyers_h24": 1608,
+        "sellers_h24": 1403
+      },
+      {
+        "name": "PUMP / USDC",
+        "address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+        "dex": "pumpswap",
+        "created_at": "2026-05-01T00:00:00Z",
+        "reserve_in_usd": 18416799.6478,
+        "volume_usd_h24": 6919973.11344798,
+        "price_change_h24": 0.01,
+        "buys_h24": 8348,
+        "sells_h24": 6174,
+        "buyers_h24": 1417,
+        "sellers_h24": 661
+      },
+      {
+        "name": "USD1 / USDC",
+        "address": "BCDdHonby65iduz3Ev3c9v5XjNkzyu5e56KRFHpBM4T9",
+        "dex": "raydium-clmm",
+        "created_at": "2026-05-01T00:00:09Z",
+        "reserve_in_usd": 9886340.4407,
+        "volume_usd_h24": 6691767.91567409,
+        "price_change_h24": 0.01,
+        "buys_h24": 10145,
+        "sells_h24": 7600,
+        "buyers_h24": 1095,
+        "sellers_h24": 1407
+      }
+    ],
+    "pool_count": 20,
+    "earliest_pool_created_at": "2024-05-29T03:06:00Z",
+    "top_pool": {
+      "name": "PUMP / USDC",
+      "address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
+      "dex": "pumpswap",
+      "created_at": "2026-05-01T00:00:00Z",
+      "reserve_in_usd": 18416799.6478,
+      "volume_usd_h24": 6919973.11344798,
+      "price_change_h24": 0.01,
+      "buys_h24": 8348,
+      "sells_h24": 6174,
+      "buyers_h24": 1417,
+      "sellers_h24": 661
+    },
+    "pool_aggregated_fields": [],
+    "top_holders": [
+      {
+        "address": "7VHUFJHWu2CuExkJcJrzhQPJ2oygupTWkL2A2For4BmE",
+        "amount": 1602960620.120268,
+        "percentage": 20.9674,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "4Dg89gRmz8rUrTRiBP6XzfWJWtEuAxEYAWXn64AE3xvi",
+        "amount": 226011653.914137,
+        "percentage": 2.9563,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "DBD8hAwLDRQkTsu6EqviaYNGKPnsAMmQonxf7AH8ZcFY",
+        "amount": 149989055.870314,
+        "percentage": 1.9619,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "8Vkgsarud8mSc1gkzayGA7XhNQfq4wDJRxTWDgq8RaJD",
+        "amount": 148299892.123033,
+        "percentage": 1.9398,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "E1bQJ8eMMn3zmeSewW3HQ8zmJr7KR75JonbwAtWx2bux",
+        "amount": 111606533.037861,
+        "percentage": 1.4599,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU",
+        "amount": 104617519.393405,
+        "percentage": 1.3684,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "AVzP2GeRmqGphJsMxWoqjpUifPpCret7LqWhD8NWQK49",
+        "amount": 97949117.230426,
+        "percentage": 1.2812,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF",
+        "amount": 87084647.138566,
+        "percentage": 1.1391,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "3csuXZKah5rgpb8RiwX9XfjrMxcp3u1K9mBdCwL51spj",
+        "amount": 83147769.868364,
+        "percentage": 1.0876,
+        "is_contract": null,
+        "label": null
+      },
+      {
+        "address": "7s1da8DduuBFqGra5bJBjpnvL5E9mGzCuMk1Qkh4or2Z",
+        "amount": 82533069.597516,
+        "percentage": 1.0796,
+        "is_contract": null,
+        "label": null
+      }
+    ],
+    "coin": {
+      "id": "usd-coin",
+      "market_cap_rank": 4,
+      "categories": [
+        "Stablecoins",
+        "USD Stablecoin",
+        "Solana Ecosystem",
+        "Avalanche Ecosystem",
+        "Polygon Ecosystem",
+        "Near Protocol Ecosystem",
+        "Arbitrum Ecosystem",
+        "Celo Ecosystem",
+        "Ethereum Ecosystem",
+        "XDC Ecosystem",
+        "Cronos Ecosystem",
+        "Algorand Ecosystem",
+        "Optimism Ecosystem",
+        "Aptos Ecosystem",
+        "ZkSync Ecosystem",
+        "Sui Ecosystem",
+        "Base Ecosystem",
+        "Injective Ecosystem",
+        "Starknet Ecosystem",
+        "Hedera Ecosystem",
+        "Stellar Ecosystem",
+        "XRP Ledger Ecosystem",
+        "X Layer Ecosystem",
+        "Hyperliquid Ecosystem",
+        "Sonic Ecosystem",
+        "Fiat-backed Stablecoin",
+        "Sei Network Ecosystem",
+        "World Chain Ecosystem",
+        "Morph L2 Ecosystem",
+        "World Liberty Financial Portfolio",
+        "Ink Ecosystem",
+        "Made in USA",
+        "Unichain Ecosystem",
+        "HyperEVM Ecosystem",
+        "Plume Network Ecosystem",
+        "Plasma Ecosystem",
+        "Monad Ecosystem",
+        "Base Native",
+        "MiCA-Compliant Stablecoin",
+        "Arc Ecosystem",
+        "GENIUS Act Compliant Stablecoin",
+        "Pharos Ecosystem",
+        "Elysium (Kinetiq) Ecosystem"
+      ],
+      "genesis_date": null,
+      "ath_usd": 1.043,
+      "ath_change_percentage": -4.2441,
+      "atl_usd": 0.877647
+    }
+  },
+  "score": {
+    "risk_score": 50,
+    "grade": "HIGH",
+    "flags": [
+      {
+        "code": "holder_concentration",
+        "severity": "high",
+        "title": "High holder concentration",
+        "detail": "Top 10 holders control 35.2% of supply. For established tokens this figure typically includes exchange, treasury and vesting wallets, which this API tier does not label.",
+        "points": 20
+      },
+      {
+        "code": "whale_holder",
+        "severity": "high",
+        "title": "Single dominant holder",
+        "detail": "The largest single wallet holds 21.0% of supply.",
+        "points": 20
+      },
+      {
+        "code": "mint_authority",
+        "severity": "low",
+        "title": "Mint authority still active",
+        "detail": "New supply can still be minted by the authority holder. This is the issuer's regulatory design for a fiat-backed stablecoin.",
+        "points": 5
+      },
+      {
+        "code": "freeze_authority",
+        "severity": "low",
+        "title": "Freeze authority still active",
+        "detail": "The authority holder can freeze token accounts. This is the issuer's regulatory design for a fiat-backed stablecoin.",
+        "points": 5
+      }
+    ],
+    "positives": [
+      {
+        "code": "many_holders",
+        "title": "Broad holder base",
+        "detail": "9,643,372 holder wallets reported."
+      },
+      {
+        "code": "deep_liquidity",
+        "title": "Deep liquidity",
+        "detail": "Total DEX liquidity is $303,509,251."
+      },
+      {
+        "code": "established",
+        "title": "Established market",
+        "detail": "Earliest tracked pool is 2.5 years old."
+      },
+      {
+        "code": "high_gt_score",
+        "title": "Strong GeckoTerminal score",
+        "detail": "GT score is 79/100."
+      },
+      {
+        "code": "cg_listed",
+        "title": "Listed on CoinGecko",
+        "detail": "CoinGecko coin id: usd-coin."
+      },
+      {
+        "code": "has_website",
+        "title": "Project website listed",
+        "detail": "https://www.circle.com/en/usdc"
+      }
+    ],
+    "derived": {
+      "liquidity_fdv_pct": 3.9684095851324446,
+      "volume_fdv_ratio": 0.13909971221027298,
+      "age_days": 919.3047937296296,
+      "top_pool_liquidity_share_pct": 6.06795330432917
+    }
+  }
+}
